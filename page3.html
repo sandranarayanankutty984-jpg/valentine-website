@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Our Memories</title>
+
+<style>
+body{
+    margin:0;
+    padding:50px;
+    background:#5b2a86;
+    font-family:"Georgia", serif;
+    text-align:center;
+    color:white;
+}
+
+h1{
+    margin-bottom:50px;
+}
+
+.gallery{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.polaroid{
+    background:white;
+    padding:10px 10px 30px 10px;
+    width:220px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+    transform:rotate(-5deg);
+    transition:0.3s;
+}
+
+.polaroid:nth-child(2){
+    transform:rotate(5deg);
+}
+
+.polaroid:nth-child(3){
+    transform:rotate(-3deg);
+}
+
+.polaroid:nth-child(4){
+    transform:rotate(4deg);
+}
+
+.polaroid:hover{
+    transform:scale(1.05);
+}
+
+.polaroid img{
+    width:100%;
+}
+
+.next{
+    margin-top:60px;
+}
+
+.next a{
+    text-decoration:none;
+    background:white;
+    color:#5b2a86;
+    padding:15px 30px;
+    border-radius:30px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Some moments I never want to outgrow 🤍</h1>
+
+<div class="gallery">
+    <div class="polaroid"><img src="pic1.jpeg"></div>
+    <div class="polaroid"><img src="pic2.jpeg"></div>
+    <div class="polaroid"><img src="pic3.jpeg"></div>
+    <div class="polaroid"><img src="pic4.jpeg"></div>
+</div>
+
+<div class="next">
+    <a href="page4.html">Next 💜</a>
+</div>
+
+</body>
+</html>
